@@ -1,0 +1,194 @@
+{
+  "longitude": -119.78523159999999,
+  "input_id": "14e11ab0-e32e-4c54-a6af-6fc910790ec3",
+  "link": "https://www.google.com/maps/place/Central+Valley+Power+Electric/data=!4m7!3m6!1s0x81fb9531294ce3bb:0xc00ef7d5a1211b64!8m2!3d36.8542662!4d-119.7852316!16s%2Fg%2F11spp88pk8!19sChIJu-NMKTGV-4ERZBshodX3DsA?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+  "cid": "13839271201859509092",
+  "title": "Central Valley Power Electric",
+  "categories": [
+    "Electrical installation service",
+    "Electrician"
+  ],
+  "category": "Electrical installation service",
+  "address": "8697 N Fuller Ave, Fresno, CA 93720",
+  "open_hours": {
+    "Friday": [
+      "6 AM–7 PM"
+    ],
+    "Monday": [
+      "6 AM–7 PM"
+    ],
+    "Saturday": [
+      "6 AM–7 PM"
+    ],
+    "Sunday": [
+      "Closed"
+    ],
+    "Thursday": [
+      "6 AM–7 PM"
+    ],
+    "Tuesday": [
+      "6 AM–7 PM"
+    ],
+    "Wednesday": [
+      "6 AM–7 PM"
+    ]
+  },
+  "popular_times": {},
+  "web_site": "",
+  "phone": "(559) 831-1723",
+  "plus_code": "V637+PW Fresno, California",
+  "review_count": 7,
+  "review_rating": 3.1,
+  "reviews_per_rating": {
+    "1": 3,
+    "2": 0,
+    "3": 0,
+    "4": 1,
+    "5": 3
+  },
+  "latitude": 36.8542662,
+  "longtitude": -119.78523159999999,
+  "status": "",
+  "description": "",
+  "reviews_link": "",
+  "thumbnail": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=yzAxUp9A02fREvifjqZyIg&cb_client=search.gws-prod.grass&w=408&h=240&yaw=256.68958&pitch=0&thumbfov=100",
+  "timezone": "America/Los_Angeles",
+  "price_range": "",
+  "data_id": "0x81fb9531294ce3bb:0xc00ef7d5a1211b64",
+  "street_view_url": "",
+  "place_id": "ChIJu-NMKTGV-4ERZBshodX3DsA",
+  "images": [],
+  "reservations": null,
+  "order_online": null,
+  "menu": {
+    "link": "",
+    "source": ""
+  },
+  "owner": {
+    "id": "101400922293332785322",
+    "name": "Central Valley Power Electric (Owner)",
+    "link": "https://www.google.com/maps/contrib/101400922293332785322"
+  },
+  "complete_address": {
+    "borough": "",
+    "street": "8697 N Fuller Ave",
+    "city": "Fresno",
+    "postal_code": "93720",
+    "state": "California",
+    "country": "US"
+  },
+  "credit_cards_accepted": null,
+  "about": null,
+  "user_reviews": [
+    {
+      "Name": "Jon Linzey",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocKnvqmLIq_4g43W-LJrSbU-M5HY8sshNhaEMj8nKpoKhbYsAQ=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "Literally saved my house from burning down. Won’t name names but several would have just switched the plug and moved on. Mike found crazy stuff and brought it to our attention.  He gave advice.  Pros and cons of doing the work or not doing the work. He presented evidence and very reasonable prices and left us alone to decide.  The work was done efficiently and Beautiful end product.  Highly recommend.",
+      "Images": null,
+      "When": "10 months ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tsa1dVTnBSRE5CU21SMloxTnZOV3hhVmtWV2NFRRAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/110070870668523146340/reviews?hl=en-US",
+      "posted_at_unix_micros": 1770085985316334,
+      "updated_at_unix_micros": 1770085985316334,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "Literally saved my house from burning down. Won’t name names but several would have just switched the plug and moved on. Mike found crazy stuff and brought it to our attention.  He gave advice.  Pros and cons of doing the work or not doing the work. He presented evidence and very reasonable prices and left us alone to decide.  The work was done efficiently and Beautiful end product.  Highly recommend.",
+      "text_translated": "",
+      "published_at": "2026-02-03T02:33:05.316334Z"
+    },
+    {
+      "Name": "Jonathan Brown",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocIzgDIYTkrDewuoIBV9o6L1fd1pQVbq60Y2A88lI3zi1hNnLQ=s120-c-rp-mo-ba12-br100",
+      "Rating": 1,
+      "Description": "I felt safe since he was licensed and bonded to give him too much money upfront.  He then hounded me for more and refused to do some of the work for it.  PGE confirmed that he lied about an appointment and that he never filed any paperwork.  He said he would give me a refund months ago.  There are multiple parties that have a claim against his bond, now.",
+      "Images": null,
+      "When": "3 years ago",
+      "review_id": "ChZDSUhNMG9nS0VJQ0FnSURKbnJfaUx3EAE",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 1,
+      "author_url": "https://www.google.com/maps/contrib/111358422865521603548/reviews?hl=en-US",
+      "posted_at_unix_micros": 1689614216046886,
+      "updated_at_unix_micros": 1689614216046886,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "I felt safe since he was licensed and bonded to give him too much money upfront.  He then hounded me for more and refused to do some of the work for it.  PGE confirmed that he lied about an appointment and that he never filed any paperwork.  He said he would give me a refund months ago.  There are multiple parties that have a claim against his bond, now.",
+      "text_translated": "",
+      "published_at": "2023-07-17T17:16:56.046886Z"
+    },
+    {
+      "Name": "jayofinest",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocLSUvnkt0Vn4vzw-l4faFA-fiD1H6UEzrvDjd_EHxVYW4HXZqQ=s120-c-rp-mo-ba12-br100",
+      "Rating": 1,
+      "Description": "ROBBERY. Looks weren't deceiving, but yet he was very nice, then overcharged me for a simple job. He doesn't have an office, 10521 N Minnewawa Clovis, Ca.",
+      "Images": null,
+      "When": "Edited 11 months ago",
+      "review_id": "ChZDSUhNMG9nS0VJQ0FnTUN3ejRpRUNREAE",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 1,
+      "author_url": "https://www.google.com/maps/contrib/102740647008067146642/reviews?hl=en-US",
+      "posted_at_unix_micros": 1742609791625352,
+      "updated_at_unix_micros": 1768671550876170,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "ROBBERY. Looks weren't deceiving, but yet he was very nice, then overcharged me for a simple job. He doesn't have an office, 10521 N Minnewawa Clovis, Ca.",
+      "text_translated": "",
+      "published_at": "2025-03-22T02:16:31.625352Z"
+    },
+    {
+      "Name": "Chris G",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a-/ALV-UjUGEQbvGSL32B-0nyrOI6TR07VclZ4XtWvPm14JKYIDM3J_A_Y=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "Very professional, went out of their way to quickly respond to our call. Gave options and candid professional advice. Fixed and solved the electrical issue. Excellent follow through and   follow up to ensure we were satisfied. Highly recommend.",
+      "Images": null,
+      "When": "4 years ago",
+      "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNXaEtub0l3EAE",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/106678353083984278193/reviews?hl=en-US",
+      "posted_at_unix_micros": 1645150295436343,
+      "updated_at_unix_micros": 1645150295436343,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "Very professional, went out of their way to quickly respond to our call. Gave options and candid professional advice. Fixed and solved the electrical issue. Excellent follow through and   follow up to ensure we were satisfied. Highly recommend.",
+      "text_translated": "",
+      "reply_text_original": "Thank you so much for such a great review. It was a true pleasure helping you and also feel free to contact us for electrical services or electrical advise you might ever need. Thank you",
+      "reply_language": "en",
+      "reply_posted_at_unix_micros": 1645238207000000,
+      "reply_updated_at_unix_micros": 1645238341000000,
+      "published_at": "2022-02-18T02:11:35.436343Z"
+    },
+    {
+      "Name": "Matt Dolph",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocJzVpod_hMMyvDUz2z-zP9zsSHTaWKC5IGLIVWJRWfguXkXdQ=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "Was on time and very professional and a pleasure to deal with. Was fast and knowledgeable about any questions I had. Will be using them on future projects.",
+      "Images": null,
+      "When": "4 years ago",
+      "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNXMUwtOGFBEAE",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/111695980234282896967/reviews?hl=en-US",
+      "posted_at_unix_micros": 1645234722857841,
+      "updated_at_unix_micros": 1645234722857841,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "Was on time and very professional and a pleasure to deal with. Was fast and knowledgeable about any questions I had. Will be using them on future projects.",
+      "text_translated": "",
+      "reply_text_original": "Thank you so much for the review it was a true pleasure to meet you as well as provide you with our services. Please feel free to contact us for any other electrical needs you might have. Thank You",
+      "reply_language": "en",
+      "reply_posted_at_unix_micros": 1645238096000000,
+      "reply_updated_at_unix_micros": 1645238096000000,
+      "published_at": "2022-02-19T01:38:42.857841Z"
+    }
+  ],
+  "user_reviews_extended": null,
+  "emails": null
+}
